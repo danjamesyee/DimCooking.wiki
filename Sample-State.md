@@ -21,7 +21,7 @@
       1: {
         id: 1,
         title: "Shrimp Dumpling(蝦餃)",
-        summary: ""
+        summary: "",
 	ingredients: "",
         preparation: "",
         rating: 4
