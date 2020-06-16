@@ -31,7 +31,7 @@
         title: "Barbecue Pork Bun (叉燒包)",
         summary: "",
         ingredients: "",
-        preparation: ""
+        preparation: "",
         rating: 4
       }
     },
