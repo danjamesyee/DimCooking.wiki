@@ -31,7 +31,11 @@
         summary: "",
 	ingredients: "",
         preparation: "",
-        rating: 4
+        rating: 4,
+        ratingsIds: [1],
+        cookingNotesIds: [2],
+        recipeTagsIds: [2],
+         
       },
       2: {
         id: 2,
@@ -39,7 +43,10 @@
         summary: "",
         ingredients: "",
         preparation: "",
-        rating: 4
+        rating: 4,
+        ratingsIds: [2],
+        cookingNotesIds: [1],
+        recipeTagsIds: [1],
       }
     },
     ratings: {
@@ -59,13 +66,15 @@
         id: 1,
         recipeId: 2,
         authorId: 1,
-        body: ""
+        body: "",
+        cookingNoteLikesIds: [1]
       },
       2: {
         id: 2,
         recipeId: 1,
         authorId: 2,
-        body: ""
+        body: "",
+        cookingNoteLikesIds: [2, 3]
       }
     },
     savedRecipes: {
@@ -113,7 +122,7 @@
       1: {
         id: 1,
         recipeId: 1,
-        cookingNoteId: 2
+        cookingNoteId: 1
       },
       2: {
         id: 2,
@@ -130,7 +139,7 @@
       1: {
         id: 1,
         recipeId: 1,
-        tagId: 2
+        tagId: 1
       },
       2: {
         id: 2,
@@ -139,8 +148,8 @@
       },
       3: {
         id: 3,
-        recipeId: 1,
-        tagId: 2
+        recipeId: 2,
+        tagId: 3
       }
     },
     tags: {
