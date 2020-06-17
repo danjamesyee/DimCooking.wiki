@@ -26,3 +26,7 @@
    * `GET /api/recipes/recipe_id/cooking_notes/cooking_note_id` - returns a cooking note
    * `POST /api/recipes/recipe_id/cooking_notes` - create cooking note
    * `DELETE /api/recipes/recipe_id/cooking_notes/cooking_note_id` - delete cooking note
+
+### saved
+   * `POST /api/saved_recipes/` - add a recipe to saved list
+   * `DELETE /api/saved_recipes/recipe_id` - delete a recipe from saved list 
