@@ -8,13 +8,20 @@
         email: "danjamesyee@gmail.com",
         firstName: "Daniel",
         lastName: "Yee",
+        savedRecipeIds: [2],
+        cookedRecipeIds: [1,2],
+        recommendedRecipeIds: [2],
+
       },
       2: {
         id: 2,
         username: "tbone123",
         email: "tchambers@gmail.com",
         firstName: "Travis",
-        lastName: "Chambers"
+        lastName: "Chambers",
+        savedRecipeIds: [1],
+        cookedRecipeIds: [3],
+        recommendedRecipeIds: [1],
       }
 		},
     recipes: {
@@ -87,7 +94,7 @@
       3: {
         id: 3,
         recipeId: 4,
-        userId: 1
+        userId: 2
       }
     },
     recommendedRecipes: {
