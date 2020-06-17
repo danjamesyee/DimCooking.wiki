@@ -13,3 +13,16 @@
 ### session
    * `POST /api/session` - log in
    * `DELETE /api/session` - log out 
+
+### recipes
+   * `GET /api/recipes` recipe index
+   * `GET /api/recipes/recipe_id` returns recipe
+
+### tags
+   * `GET /api/tags/tag_id` return recipes by tag
+
+### cooking notes
+   * `GET /api/recipes/recipe_id/cooking_notes` - returns cooking notes on a recipe
+   * `GET /api/recipes/recipe_id/cooking_notes/cooking_note_id` - returns a cooking note
+   * `POST /api/recipes/recipe_id/cooking_notes` - create cooking note
+   * `DELETE /api/recipes/recipe_id/cooking_notes/cooking_note_id` - delete cooking note
