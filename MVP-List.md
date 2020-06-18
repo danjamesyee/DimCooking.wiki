@@ -29,4 +29,13 @@ Dim Cooking, a New York Times Cooking clone that allows users to view and leave 
 
   * Users can search for recipes by title
 
-## 8. 
+## 8. Cooked recipes button (7/05/2020, 1 day)
+
+  * Users can mark recipes as cooked on their show page
+
+## BONUS
+
+## 9. Tags (2 days)
+
+  * Recipes have tags
+  * Recipes can be searched by tags
