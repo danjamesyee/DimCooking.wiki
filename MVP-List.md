@@ -14,6 +14,8 @@ Dim Cooking, a New York Times Cooking clone that allows users to view and leave 
 ## 4. Recipe pages (06/29/2020, 2 days) 
 
   * Recipe image, ingredients, description, and instructions
+  * Ratings displayed
+  * Recipes can be marked saved
   * Carousel for recommended recipes(bonus)
 
 ## 5. Cooking notes (07/01/2020, 2 days)
@@ -39,3 +41,13 @@ Dim Cooking, a New York Times Cooking clone that allows users to view and leave 
 
   * Recipes have tags
   * Recipes can be searched by tags
+
+## 10. Cooking note likes (2 days)
+
+  * Cooking notes can be liked by logged in users
+  * Like count displayed for each note
+
+## 11. Recipe ratings (1 day)
+
+  * Users can rate recipes on recipes page
+  * Average rating displayed on recipes page
