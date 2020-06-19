@@ -24,6 +24,7 @@
 | `summary`     | string      | not null                  |
 | `ingredients` | string      | not null                  |
 | `preparation` | string      | not null                  |
+| `cooked`      | boolean     | not null                  |
 | `author_id`   | integer     | not null, indexed, foreign key |
 | `created_at`  | datetime    | not null.                 |
 | `updated_at`  | datetime    | not null.                 |
@@ -84,18 +85,7 @@
 * `user_id` references `users`
 * index on `[:recipe_id, user_id], unique: true`
 
-## `cooked recipes`
-| column name   | data type     | details  |
-| ------------- |:-------------:| :-----   |
-| `id`          | integer     | not null, primary key     |
-| `recipe_id`   | integer     | not null, indexed, foreign key |
-| `user_id`     | integer     | not null, indexed, foreign key |
-| `created_at`  | datetime    | not null                 |
-| `updated_at`  | datetime    | not null                 |
 
-* `recipe_id` references `recipes`
-* `user_id` references `users`
-* index on `[:recipe_id, user_id], unique: true`
 
 ## `recommended recipes`
 | column name   | data type     | details  |
