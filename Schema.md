@@ -24,7 +24,6 @@
 | `summary`     | string      | not null                  |
 | `ingredients` | string      | not null                  |
 | `preparation` | string      | not null                  |
-| `cooked`      | boolean     | not null                  |
 | `author_id`   | integer     | not null, indexed, foreign key |
 | `created_at`  | datetime    | not null.                 |
 | `updated_at`  | datetime    | not null.                 |
@@ -78,6 +77,7 @@
 | `id`          | integer     | not null, primary key     |
 | `recipe_id`   | integer     | not null, indexed, foreign key |
 | `user_id`     | integer     | not null, indexed, foreign key |
+| `cooked`      | boolean     | not null                  |
 | `created_at`  | datetime    | not null                 |
 | `updated_at`  | datetime    | not null                 |
 
