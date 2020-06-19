@@ -45,7 +45,6 @@
         ingredients: "",
         preparation: "",
         rating: 4,
-        cooked: false,
         ratingsIds: [2],
         cookingNotesIds: [1],
         recipeTagsIds: [1],
@@ -82,11 +81,13 @@
     savedRecipes: {
       1: {
         id: 1,
+        cooked: false,
         recipeId: 1,
         userId: 2
       },
       2: {
         id: 2,
+        cooked: false,
         recipeId: 2,
         userId: 1
       },
