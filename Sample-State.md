@@ -89,23 +89,6 @@
         userId: 1
       },
     },
-    cookedRecipes: {
-      1: {
-        id: 1,
-        recipeId: 1,
-        userId: 1
-      },
-      2: {
-        id: 2,
-        recipeId: 2,
-        userId: 1
-      },
-      3: {
-        id: 3,
-        recipeId: 4,
-        userId: 2
-      }
-    },
     recommendedRecipes: {
       1: {
         id: 1,
