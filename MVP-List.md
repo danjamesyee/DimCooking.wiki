@@ -18,7 +18,7 @@ Dim Cooking, a New York Times Cooking clone that allows users to view and leave 
 ## 4. Recipe pages (06/29/2020, 2 days) 
 
   * Recipe image, ingredients, description, and instructions
-  * Ratings displayed
+  * Ratings displayed(placeholder until later)
   * Recipes can be marked saved
   * Carousel for recommended recipes(bonus)
 
